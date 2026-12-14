@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="1"/>
+        <attribute name="authors" value="PC-306-10"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-14 09:29:37 "/>
+        <attribute name="created" value="UEMtMzA2LTEwO0RFU0tUT1AtS045R0JFUDsyMDI2LTEyLTE0OyIwOTowNjoxNiAiOzI3NjE="/>
+        <attribute name="edited" value="UEMtMzA2LTEwO0RFU0tUT1AtS045R0JFUDsyMDI2LTEyLTE0OyIwOToyOTozNyAiOzM7Mjg3OQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="xarid, yetkazish, yakuniy" type="Integer" array="False" size=""/>
+            <input variable="xarid"/>
+            <if expression="xarid &gt;=100000">
+                <then>
+                    <assign variable="yetkazish" expression="0"/>
+                </then>
+                <else>
+                    <assign variable="yetkazish" expression="xarid*0.10"/>
+                </else>
+            </if>
+            <assign variable="yakuniy" expression="xarid+yetkazish"/>
+            <output expression="yakuniy" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

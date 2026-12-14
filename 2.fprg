@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="1"/>
+        <attribute name="authors" value="PC-306-10"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-14 09:20:37 "/>
+        <attribute name="created" value="UEMtMzA2LTEwO0RFU0tUT1AtS045R0JFUDsyMDI2LTEyLTE0OyIwOTowNjoxNiAiOzI3NjE="/>
+        <attribute name="edited" value="UEMtMzA2LTEwO0RFU0tUT1AtS045R0JFUDsyMDI2LTEyLTE0OyIwOToyMDozNyAiOzI7Mjg2OQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="jami, soat, daqiqa" type="Integer" array="False" size=""/>
+            <input variable="jami"/>
+            <assign variable="soat" expression="jami/60"/>
+            <assign variable="daqiqa" expression="jami%60"/>
+            <output expression="soat" newline="True"/>
+            <output expression="daqiqa" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

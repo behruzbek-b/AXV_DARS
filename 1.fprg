@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="1"/>
+        <attribute name="authors" value="PC-306-10"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-14 09:14:54 "/>
+        <attribute name="created" value="UEMtMzA2LTEwO0RFU0tUT1AtS045R0JFUDsyMDI2LTEyLTE0OyIwOTowNjoxNiAiOzI3NjE="/>
+        <attribute name="edited" value="UEMtMzA2LTEwO0RFU0tUT1AtS045R0JFUDsyMDI2LTEyLTE0OyIwOToxNDo1NCAiOzE7Mjg3MA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="narx, jami, chegirma, yakuniy" type="Real" array="False" size=""/>
+            <declare name="soni" type="Integer" array="False" size=""/>
+            <input variable="narx"/>
+            <input variable="soni"/>
+            <assign variable="jami" expression="narx*soni"/>
+            <assign variable="chegirma" expression="jami*0.15"/>
+            <assign variable="yakuniy" expression="jami-chegirma"/>
+            <output expression="yakuniy" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
